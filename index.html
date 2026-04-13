@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMB Business School - Institut Management de Brazzaville</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<link rel="icon" href="https://ik.imagekit.io/bambyno/IMB/277589493_351083610375061_3149880895001239583_n-removebg-preview.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'imb-green': '#1B8B4C',
+                        'imb-dark': '#0D5A30',
+                        'imb-light': '#2ECC71',
+                        'imb-gold': '#D4AF37',
+                        'imb-cream': '#F8F6F0',
+                    },
+                    fontFamily: {
+                        'sans': ['Open Sans', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(27, 139, 76, 0.85) 0%, rgba(13, 90, 48, 0.9) 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(27, 139, 76, 0.15);
+        }
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .text-shadow {
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .image-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.7) 0%, transparent 100%);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-imb-cream">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-lg transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center space-x-3">
+                    <img src="https://ik.imagekit.io/bambyno/IMB/277589493_351083610375061_3149880895001239583_n-removebg-preview.png" alt="IMB Logo" class="h-16 w-auto animate-float">
+                    <div class="hidden md:block">
+                        <h1 class="font-heading font-bold text-imb-dark text-lg leading-tight">IMB BUSINESS<br>SCHOOL</h1>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#accueil" class="text-gray-700 hover:text-imb-green font-medium transition-colors">Accueil</a>
+                    <a href="#formations" class="text-gray-700 hover:text-imb-green font-medium transition-colors">Formations</a>
+                    <a href="#admission" class="text-gray-700 hover:text-imb-green font-medium transition-colors">Admission</a>
+                    <a href="#campus" class="text-gray-700 hover:text-imb-green font-medium transition-colors">Campus</a>
+                    <a href="#contact" class="text-gray-700 hover:text-imb-green font-medium transition-colors">Contact</a>
+                    <a href="https://wa.me/message/6GP34FADKXTBK1" target="_blank" class="bg-imb-green text-white px-6 py-2 rounded-full font-semibold hover:bg-imb-dark transition-all transform hover:scale-105 shadow-lg">
+                        Inscription 2026-2027
+                    </a>
+                </div>
+
+                <button class="md:hidden text-imb-green text-2xl" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 pt-2 pb-4 space-y-2">
+                <a href="#accueil" class="block py-2 text-gray-700 hover:text-imb-green">Accueil</a>
+                <a href="#formations" class="block py-2 text-gray-700 hover:text-imb-green">Formations</a>
+                <a href="#admission" class="block py-2 text-gray-700 hover:text-imb-green">Admission</a>
+                <a href="#campus" class="block py-2 text-gray-700 hover:text-imb-green">Campus</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-imb-green">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0011.jpg?updatedAt=1776082453726" alt="IMB Campus" class="w-full h-full object-cover">
+            <div class="hero-overlay absolute inset-0"></div>
+        </div>
+        
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <div class="animate-fade-in-up">
+                <div class="inline-block bg-imb-gold/20 backdrop-blur-sm px-6 py-2 rounded-full mb-6 border border-imb-gold/30">
+                    <span class="text-imb-gold font-semibold tracking-wider uppercase text-sm">Année Académique 2026-2027</span>
+                </div>
+                <h1 class="font-heading text-5xl md:text-7xl font-bold mb-6 text-shadow leading-tight">
+                    VOTRE AVENIR<br>
+                    <span class="text-imb-gold">ENTRE VOS MAINS</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 font-light max-w-3xl mx-auto">
+                    IMB, développe toutes vos potentialités. Choisir IMB, c'est déjà réussir !
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#formations" class="bg-imb-gold text-imb-dark px-8 py-4 rounded-full font-bold text-lg hover:bg-white transition-all transform hover:scale-105 shadow-2xl">
+                        Découvrir nos formations
+                    </a>
+                    <a href="https://wa.me/message/6GP34FADKXTBK1" target="_blank" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-imb-green transition-all flex items-center gap-2">
+                        <i class="fab fa-whatsapp"></i> Contact WhatsApp
+                    </a>
+                </div>
+
+                <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+                        <div class="text-3xl font-bold text-imb-gold">3</div>
+                        <div class="text-sm">Pôles d'excellence</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+                        <div class="text-3xl font-bold text-imb-gold">3</div>
+                        <div class="text-sm">Années de Licence</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+                        <div class="text-3xl font-bold text-imb-gold">4</div>
+                        <div class="text-sm">Campus au Congo</div>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-sm rounded-lg p-4 border border-white/20">
+                        <div class="text-3xl font-bold text-imb-gold">2003</div>
+                        <div class="text-sm">Année de fondation</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <i class="fas fa-chevron-down text-white text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Info Bar -->
+    <div class="bg-imb-dark text-white py-4">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-center gap-6 text-sm md:text-base">
+            <span class="flex items-center gap-2"><i class="fas fa-clock text-imb-gold"></i> Lun-Ven: 8h00-18h00 | Sam: 8h-14h</span>
+            <span class="flex items-center gap-2"><i class="fas fa-calendar-alt text-imb-gold"></i> Rentrée: 05/10/26 & 07/12/26</span>
+            <a href="tel:+242068354457" class="flex items-center gap-2 hover:text-imb-gold transition-colors"><i class="fas fa-phone text-imb-gold"></i> +242 06 835 44 57</a>
+        </div>
+    </div>
+
+    <!-- Formations Section -->
+    <section id="formations" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-imb-dark mb-4">Nos Offres de Formation</h2>
+                <div class="w-24 h-1 bg-imb-gold mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">Licence Professionnelle (BAC+3) - Durée: 3 ans</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Pôle Tertiaire -->
+                <div class="card-hover bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-xl overflow-hidden border-t-4 border-blue-600">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-briefcase text-3xl text-blue-600"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-gray-800 mb-4">Pôle Tertiaire</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Gestion des Ressources Humaines</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Comptabilité</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Commerce International</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Transport et Logistique</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Banque et Microfinance</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Communication et Publicité</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Management Hôtellerie et Restauration</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Management des Entreprises et Entrepreneuriat</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pôle Agricole -->
+                <div class="card-hover bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-xl overflow-hidden border-t-4 border-imb-green">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-imb-green/10 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-seedling text-3xl text-imb-green"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-gray-800 mb-4">Pôle Agricole</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Production Végétale</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Production et Santé Animales</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Transformation Agro-alimentaire</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6 p-4 bg-imb-green/5 rounded-lg">
+                            <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260412-WA0017.jpg?updatedAt=1776082454202" alt="Travaux pratiques agricole" class="w-full h-32 object-cover rounded-lg mb-2">
+                            <p class="text-xs text-gray-500 italic">Travaux pratiques au champ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pôle Technique -->
+                <div class="card-hover bg-gradient-to-br from-white to-gray-50 rounded-2xl shadow-xl overflow-hidden border-t-4 border-purple-600">
+                    <div class="relative h-48 overflow-hidden">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/sofware-developer-thinking-while-touching-beard-while-typing-laptop-sitting-desk-with-multiple-screens-parsing-code-focused-database-admin-working-with-team-coding-background.jpg" alt="Développement logiciel" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 image-overlay"></div>
+                        <div class="absolute bottom-4 left-4 text-white">
+                            <span class="bg-purple-600 px-3 py-1 rounded-full text-xs font-bold">NOUVEAU</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6">
+                            <i class="fas fa-laptop-code text-3xl text-purple-600"></i>
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-gray-800 mb-4">Pôle Technique</h3>
+                        <ul class="space-y-3 text-gray-600">
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Informatique Réseau</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Génie Logiciel (Développement des Applications)</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Génie Électrique et Énergie Renouvelable</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <i class="fas fa-check-circle text-imb-green mt-1"></i>
+                                <span>Chimie Industrielle</span>
+                            </li>
+                        </ul>
+                        <div class="mt-6 p-4 bg-purple-50 rounded-lg">
+                            <p class="text-sm text-purple-800 font-medium">Formations pratiques avec les dernières technologies</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organisation des Études -->
+    <section class="py-20 bg-imb-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-4xl font-bold text-imb-dark mb-6">Organisation des Études</h2>
+                    <div class="space-y-6">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-imb-green rounded-full flex items-center justify-center text-white font-bold shrink-0">L1</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Licence 1 - Semestres 1 & 2</h4>
+                                <p class="text-gray-600">10 mois de formation intensive</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-imb-green rounded-full flex items-center justify-center text-white font-bold shrink-0">L2</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Licence 2 - Semestres 3 & 4</h4>
+                                <p class="text-gray-600">10 mois avec approfondissement</p>
+                            </div>
+                        </div>
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 bg-imb-green rounded-full flex items-center justify-center text-white font-bold shrink-0">L3</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Licence 3 - Semestres 5 & 6</h4>
+                                <p class="text-gray-600">10 mois + Mémoire de fin d'études</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8 p-6 bg-white rounded-xl shadow-lg border-l-4 border-imb-gold">
+                        <h4 class="font-bold text-imb-dark mb-2"><i class="fas fa-sun mr-2 text-imb-gold"></i>Horaires Flexibles</h4>
+                        <p class="text-gray-600">Cours du jour : 07h00-12h00</p>
+                        <p class="text-gray-600">Cours du soir : 18h00-20h00</p>
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0004.jpg?updatedAt=1776082450706" alt="Étudiants en examen" class="rounded-2xl shadow-lg w-full h-48 object-cover transform translate-y-8">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0012.jpg?updatedAt=1776082453997" alt="Remise de certificats" class="rounded-2xl shadow-lg w-full h-48 object-cover">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0017.jpg?updatedAt=1776082454257" alt="Étudiants IMB" class="rounded-2xl shadow-lg w-full h-48 object-cover transform translate-y-8">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0005.jpg?updatedAt=1776082448844" alt="Salle de classe" class="rounded-2xl shadow-lg w-full h-48 object-cover">
+                    </div>
+                    
+                    <!-- PDG Section -->
+                    <div class="bg-white rounded-2xl shadow-xl overflow-hidden mt-8">
+                        <div class="relative h-64">
+                            <img src="https://ik.imagekit.io/bambyno/IMB/550094075_1216245977192149_1027916380972675577_n.jpg" alt="Président Directeur Général IMB" class="w-full h-full object-cover object-top">
+                            <div class="absolute inset-0 bg-gradient-to-t from-imb-dark/90 to-transparent"></div>
+                            <div class="absolute bottom-4 left-6 text-white">
+                                <h4 class="font-heading text-xl font-bold">Président Directeur Général</h4>
+                                <p class="text-imb-gold">IMB Business School</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admission & Frais -->
+    <section id="admission" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-imb-dark mb-4">Admission & Frais de Scolarité</h2>
+                <div class="w-24 h-1 bg-imb-gold mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Dossier d'inscription -->
+                <div class="bg-gradient-to-br from-imb-green to-imb-dark rounded-2xl p-8 text-white shadow-2xl">
+                    <h3 class="font-heading text-2xl font-bold mb-6 flex items-center gap-3">
+                        <i class="fas fa-folder-open text-imb-gold"></i>
+                        Éléments du Dossier Étudiant
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-file-alt text-imb-gold mt-1"></i>
+                            <span>Photocopie d'acte de naissance</span>
+                        </li>
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-images text-imb-gold mt-1"></i>
+                            <span>4 photos format identité en couleur</span>
+                        </li>
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-graduation-cap text-imb-gold mt-1"></i>
+                            <span>Attestation du BAC ou diplôme du BAC</span>
+                        </li>
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-list-ol text-imb-gold mt-1"></i>
+                            <span>Copie du relevé des notes du BAC</span>
+                        </li>
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-exchange-alt text-imb-gold mt-1"></i>
+                            <span>Relevés L1, L2, L3 (pour les transferts)</span>
+                        </li>
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-envelope text-imb-gold mt-1"></i>
+                            <span>Deux (2) enveloppes kaki A4</span>
+                        </li>
+                        <li class="flex items-start gap-3 bg-white/10 p-3 rounded-lg">
+                            <i class="fas fa-pencil-alt text-imb-gold mt-1"></i>
+                            <span>Une (1) rame de papier A4 + 4 feutres</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Frais de scolarité -->
+                <div class="space-y-6">
+                    <div class="bg-white border-2 border-gray-200 rounded-2xl p-6 hover:border-imb-green transition-colors shadow-lg">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="font-heading text-xl font-bold text-imb-dark">Licence 1 (L1)</h4>
+                            <span class="bg-imb-green text-white px-4 py-1 rounded-full text-sm">1ère Année</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <p class="text-gray-500 text-sm">Inscription</p>
+                                <p class="text-2xl font-bold text-imb-dark">20.000 FCFA</p>
+                            </div>
+                            <div class="bg-imb-green/10 p-4 rounded-lg">
+                                <p class="text-gray-500 text-sm">Frais mensuel</p>
+                                <p class="text-2xl font-bold text-imb-green">25.000 FCFA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border-2 border-gray-200 rounded-2xl p-6 hover:border-imb-green transition-colors shadow-lg">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="font-heading text-xl font-bold text-imb-dark">Licence 2 (L2)</h4>
+                            <span class="bg-blue-600 text-white px-4 py-1 rounded-full text-sm">2ème Année</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <p class="text-gray-500 text-sm">Inscription</p>
+                                <p class="text-2xl font-bold text-imb-dark">20.000 FCFA</p>
+                            </div>
+                            <div class="bg-blue-50 p-4 rounded-lg">
+                                <p class="text-gray-500 text-sm">Frais mensuel</p>
+                                <p class="text-2xl font-bold text-blue-600">30.000 FCFA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white border-2 border-gray-200 rounded-2xl p-6 hover:border-imb-green transition-colors shadow-lg">
+                        <div class="flex justify-between items-center mb-4">
+                            <h4 class="font-heading text-xl font-bold text-imb-dark">Licence 3 (L3)</h4>
+                            <span class="bg-imb-gold text-imb-dark px-4 py-1 rounded-full text-sm font-bold">3ème Année</span>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4 text-center">
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <p class="text-gray-500 text-sm">Inscription</p>
+                                <p class="text-2xl font-bold text-imb-dark">20.000 FCFA</p>
+                            </div>
+                            <div class="bg-imb-gold/20 p-4 rounded-lg">
+                                <p class="text-gray-500 text-sm">Frais mensuel</p>
+                                <p class="text-2xl font-bold text-imb-gold">40.000 FCFA</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-imb-dark text-white rounded-2xl p-6 text-center">
+                        <p class="text-lg mb-2">Rentrée Académique 2026-2027</p>
+                        <div class="flex justify-center gap-4 text-2xl font-bold">
+                            <span class="bg-white/20 px-4 py-2 rounded-lg">05/10/26</span>
+                            <span class="text-imb-gold">ou</span>
+                            <span class="bg-white/20 px-4 py-2 rounded-lg">07/12/26</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stages -->
+    <section class="py-16 bg-imb-green text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <i class="fas fa-briefcase text-6xl text-imb-gold mb-6"></i>
+            <h2 class="font-heading text-3xl md:text-4xl font-bold mb-4">Stages et Action Professionnelle</h2>
+            <p class="text-xl max-w-3xl mx-auto mb-8">
+                Obligatoires pour tous les étudiants dès la première année (L1) jusqu'à la troisième année (L3)
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white/20 px-6 py-3 rounded-full backdrop-blur-sm">Stage L1</span>
+                <span class="bg-white/20 px-6 py-3 rounded-full backdrop-blur-sm">Stage L2</span>
+                <span class="bg-imb-gold text-imb-dark px-6 py-3 rounded-full font-bold">Stage Pré-emploi L3</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus & Contact -->
+    <section id="campus" class="py-20 bg-imb-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-heading text-4xl md:text-5xl font-bold text-imb-dark mb-4">Nos Campus</h2>
+                <div class="w-24 h-1 bg-imb-gold mx-auto rounded-full"></div>
+                <p class="mt-4 text-gray-600">4 sites au service de l'excellence académique</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Brazzaville -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                    <div class="relative h-40">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/486044065_1051082670375148_1880011238478821267_n.jpg" alt="IMB Brazzaville" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 image-overlay"></div>
+                        <div class="absolute bottom-3 left-3 text-white">
+                            <span class="bg-imb-green px-2 py-1 rounded text-xs font-bold">SIÈGE</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold text-imb-dark mb-2">IMB Brazzaville</h3>
+                        <p class="text-gray-600 text-sm mb-4">Siège Principal</p>
+                        <p class="text-gray-700 text-sm mb-4">177 RUE Mayama, Croisement Madouk Tséké, Arrêt de bus Jane VIALLE Moungali</p>
+                        <div class="text-imb-green font-semibold text-sm">
+                            <i class="fas fa-phone mr-2"></i>06 182 08 38<br>
+                            <i class="fas fa-phone mr-2"></i>05 607 19 04
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ouesso -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                    <div class="relative h-40">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0007.jpg?updatedAt=1776082450974" alt="IMB Ouesso" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 image-overlay"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold text-imb-dark mb-2">IMB Ouesso</h3>
+                        <p class="text-gray-600 text-sm mb-4">Département de la Sangha</p>
+                        <p class="text-gray-700 text-sm mb-4">Avenue Birankem, à côté de la Mairie de l'Arrondissement 2 Mbindo-Ouesso</p>
+                        <div class="text-imb-green font-semibold text-sm">
+                            <i class="fas fa-phone mr-2"></i>06 835 44 57<br>
+                            <i class="fas fa-phone mr-2"></i>06 182 08 38
+                        </div>
+                        <a href="https://wa.me/message/6GP34FADKXTBK1" target="_blank" class="mt-3 inline-flex items-center gap-2 bg-green-500 text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-green-600 transition-all w-full justify-center">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Direct
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Kintélé -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                    <div class="relative h-40">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/568023385_1223012773182136_4870923284602352877_n.jpg" alt="IMB Kintélé" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 image-overlay"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold text-imb-dark mb-2">IMB Kintélé</h3>
+                        <p class="text-gray-600 text-sm mb-4">Brazzaville</p>
+                        <p class="text-gray-700 text-sm mb-4">Arrêt Marché Kintélé (réf: Banque Postale) en face du CSI, Quartier ISSOULI</p>
+                        <div class="text-imb-green font-semibold text-sm">
+                            <i class="fas fa-phone mr-2"></i>06 182 08 38
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pointe-Noire -->
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden card-hover">
+                    <div class="relative h-40">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260412-WA0024.jpg?updatedAt=1776082447077" alt="IMB Pointe-Noire" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 image-overlay"></div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-heading text-xl font-bold text-imb-dark mb-2">IMB Pointe-Noire</h3>
+                        <p class="text-gray-600 text-sm mb-4">Capitale Économique</p>
+                        <p class="text-gray-700 text-sm mb-4">Quartier Loandjili, arrêt Éloi en diagonal de trans boni voyage</p>
+                        <div class="text-imb-green font-semibold text-sm text-xs">
+                            <i class="fas fa-phone mr-1"></i>05 587 73 09 / 06 940 77 23<br>
+                            <i class="fas fa-phone mr-1"></i>06 662 43 66 / 05 314 42 05
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Directeur -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-heading text-4xl font-bold text-imb-dark mb-6">Contactez-nous</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 p-4 bg-imb-cream rounded-xl">
+                            <div class="w-12 h-12 bg-imb-green rounded-full flex items-center justify-center text-white">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-sm">Email</p>
+                                <p class="font-semibold text-imb-dark">mboutrude4@gmail.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center gap-4 p-4 bg-imb-cream rounded-xl">
+                            <div class="w-12 h-12 bg-imb-green rounded-full flex items-center justify-center text-white">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-sm">Site Web</p>
+                                <p class="font-semibold text-imb-dark">www.imb-educ.cg</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 p-4 bg-imb-cream rounded-xl border-2 border-imb-gold">
+                            <div class="w-12 h-12 bg-imb-gold rounded-full flex items-center justify-center text-imb-dark">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-sm">Téléphone Principal</p>
+                                <p class="font-semibold text-imb-dark text-lg">+242 06 835 44 57</p>
+                            </div>
+                        </div>
+
+                        <a href="https://wa.me/message/6GP34FADKXTBK1" target="_blank" class="flex items-center gap-4 p-4 bg-green-50 rounded-xl hover:bg-green-100 transition-colors border border-green-200">
+                            <div class="w-12 h-12 bg-green-500 rounded-full flex items-center justify-center text-white">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-500 text-sm">WhatsApp</p>
+                                <p class="font-semibold text-green-700">Contactez-nous sur WhatsApp</p>
+                            </div>
+                            <i class="fas fa-external-link-alt text-green-500 ml-auto"></i>
+                        </a>
+                    </div>
+
+                    <div class="mt-8 p-6 bg-imb-dark text-white rounded-2xl">
+                        <h3 class="font-heading text-xl font-bold mb-4 text-imb-gold">Horaires d'ouverture</h3>
+                        <div class="space-y-2">
+                            <div class="flex justify-between">
+                                <span>Lundi - Vendredi</span>
+                                <span class="font-bold">8h00 - 18h00</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>Samedi</span>
+                                <span class="font-bold">8h00 - 14h00</span>
+                            </div>
+                            <div class="flex justify-between text-imb-gold">
+                                <span>Dimanche</span>
+                                <span>Fermé</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="absolute inset-0 bg-imb-green rounded-3xl transform rotate-3 opacity-20"></div>
+                    <div class="relative bg-white p-8 rounded-3xl shadow-2xl text-center">
+                        <div class="w-48 h-48 mx-auto mb-6 rounded-full overflow-hidden border-4 border-imb-gold shadow-xl">
+                            <img src="https://ik.imagekit.io/bambyno/IMB/IMG-20260413-WA0018.jpg?updatedAt=1776082453730" alt="Directeur IMB" class="w-full h-full object-cover">
+                        </div>
+                        <h3 class="font-heading text-2xl font-bold text-imb-dark mb-2">Le Directeur</h3>
+                        <p class="text-gray-600 mb-4">Institut Management de Brazzaville</p>
+                        <div class="w-16 h-1 bg-imb-gold mx-auto rounded-full mb-4"></div>
+                        <p class="text-imb-green font-semibold italic mb-6">"Choisir IMB, c'est déjà réussir !"</p>
+                        
+                        <a href="https://wa.me/message/6GP34FADKXTBK1" target="_blank" class="inline-flex items-center gap-2 bg-green-500 text-white px-6 py-3 rounded-full font-bold hover:bg-green-600 transition-all transform hover:scale-105 shadow-lg">
+                            <i class="fab fa-whatsapp text-xl"></i>
+                            Contacter via WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-imb-dark text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div class="col-span-2">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://ik.imagekit.io/bambyno/IMB/277589493_351083610375061_3149880895001239583_n-removebg-preview.png" alt="IMB Logo" class="h-16 w-auto">
+                        <div>
+                            <h4 class="font-heading font-bold text-lg">IMB BUSINESS SCHOOL</h4>
+                            <p class="text-sm text-gray-400">Depuis 2003</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 text-sm leading-relaxed">
+                        L'Institut Management de Brazzaville forme les leaders de demain à travers des programmes académiques rigoureux et une approche professionnelle des métiers de gestion, de l'agriculture et des technologies.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-4 text-imb-gold">Liens Rapides</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#accueil" class="hover:text-imb-gold transition-colors">Accueil</a></li>
+                        <li><a href="#formations" class="hover:text-imb-gold transition-colors">Nos Formations</a></li>
+                        <li><a href="#admission" class="hover:text-imb-gold transition-colors">Admission</a></li>
+                        <li><a href="#contact" class="hover:text-imb-gold transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-heading font-bold text-lg mb-4 text-imb-gold">Nos Pôles</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><i class="fas fa-briefcase mr-2 text-blue-400"></i>Pôle Tertiaire</li>
+                        <li><i class="fas fa-seedling mr-2 text-imb-light"></i>Pôle Agricole</li>
+                        <li><i class="fas fa-laptop-code mr-2 text-purple-400"></i>Pôle Technique</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm text-gray-400">&copy; 2026 IMB Business School. Tous droits réservés.</p>
+                <div class="flex gap-4 mt-4 md:mt-0">
+                    <a href="https://www.facebook.com/IMBInstitutManagementdeBrazzaville" target="_blank" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-blue-600 transition-all">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://wa.me/message/6GP34FADKXTBK1" target="_blank" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-green-500 transition-all">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:mboutrude4@gmail.com" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-imb-gold hover:text-imb-dark transition-all">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-xl');
+            } else {
+                navbar.classList.remove('shadow-xl');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
